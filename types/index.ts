@@ -18,7 +18,6 @@ export interface Profile {
   gpa: string;
   years: string;
   links: SocialLinks;
-  resumePath: string;
 }
 
 export interface ArchitectureNode {

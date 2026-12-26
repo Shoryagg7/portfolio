@@ -11,7 +11,6 @@ import {
   Trophy,
   PenLine,
   Mail,
-  Download,
   Code2,
   ChefHat,
   Braces,
@@ -151,13 +150,6 @@ export function CommandPalette({ open, setOpen, posts }: CommandPaletteProps) {
         )}
 
         <Command.Group heading="Actions">
-          <PaletteItem
-            onSelect={() => run(() => window.open(profile.resumePath, "_blank"))}
-            keywords={["resume", "cv", "download"]}
-          >
-            <Download aria-hidden className="size-4 text-faint" />
-            Download Resume
-          </PaletteItem>
           <PaletteItem
             onSelect={() => {
               navigator.clipboard.writeText(profile.links.email);

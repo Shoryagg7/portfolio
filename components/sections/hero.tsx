@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion } from "motion/react";
-import { ArrowRight, Download } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Starfield } from "@/components/space/starfield";
 import { SolarSystem } from "@/components/space/solar-system";
 import { Magnetic } from "@/components/ui/magnetic-button";
@@ -87,13 +87,6 @@ export function Hero({ cpStats }: { cpStats: PlatformStats[] }) {
             <Button asChild size="lg">
               <a href="#projects">
                 View Projects <ArrowRight aria-hidden />
-              </a>
-            </Button>
-          </Magnetic>
-          <Magnetic>
-            <Button asChild variant="outline" size="lg">
-              <a href={profile.resumePath} target="_blank" rel="noopener">
-                <Download aria-hidden /> Resume
               </a>
             </Button>
           </Magnetic>

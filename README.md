@@ -34,7 +34,7 @@ Every section answers one recruiter question:
 
 - **Deep case studies, not cards.** Each project ([DeliverIQ](https://shoryagg7.github.io/portfolio/projects/deliveriq/), [SemanticCache](https://shoryagg7.github.io/portfolio/projects/semanticcache/)) gets a full page: problem statement, animated SVG architecture diagram, performance numbers, challenges, and every major decision broken down as **Context → Decision → Why → Trade-offs → Lesson**.
 - **Live competitive programming dashboard.** Real ratings and solved counts pulled from all three platforms at build time, each with independent graceful fallback.
-- **⌘K command palette.** Fuzzy navigation, project/blog search, resume download, profile links, copy-email, and a live accent-theme switcher. There's a visible entry point on touch devices, where ⌘K doesn't exist.
+- **⌘K command palette.** Fuzzy navigation, project/blog search, profile links, copy-email, and a live accent-theme switcher. There's a visible entry point on touch devices, where ⌘K doesn't exist.
 - **A hero solar system whose bodies are real data.** The inner orbit carries the projects, the outer carries the three CP platforms, each sized by its live rating. Hover one and it labels itself while the rest dim. Rendered in react-three-fiber, lazy-loaded so it never blocks first paint.
 - **Hand-rolled Canvas starfield.** Parallax layers, twinkle, drifting network nodes, proximity-linked edges, and accent-colored signal pulses, in ~200 lines of Canvas 2D behind the 3D scene.
 - **Fully static.** Every route prerenders to HTML. No server, no database, no runtime API calls from the browser.
@@ -174,7 +174,6 @@ Hosted on **GitHub Pages** via GitHub Actions ([`.github/workflows/deploy.yml`](
 | CP handles & fallbacks | `lib/services/cp-stats.ts` |
 | Blog posts | add `.mdx` to `content/blog/` |
 | Accent & background palette | `app/globals.css` (`:root` tokens) |
-| Résumé PDF | `public/RESUME_SHORYA.pdf` (path set in `lib/content/profile.ts`) |
 
 ---
 

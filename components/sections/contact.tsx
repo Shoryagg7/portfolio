@@ -3,7 +3,6 @@
 import { useState } from "react";
 import {
   Mail,
-  Download,
   Code2,
   ChefHat,
   Braces,
@@ -74,11 +73,6 @@ export function Contact() {
             <Button variant="outline" size="lg" onClick={copyEmail} aria-live="polite">
               {copied ? <Check aria-hidden className="text-accent" /> : <Copy aria-hidden />}
               {copied ? "Copied" : "Copy email"}
-            </Button>
-            <Button asChild variant="outline" size="lg">
-              <a href={profile.resumePath} target="_blank" rel="noopener">
-                <Download aria-hidden /> Resume
-              </a>
             </Button>
           </Reveal>
 

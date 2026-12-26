@@ -1,5 +1,4 @@
 import type { Profile } from "@/types";
-import { withBasePath } from "@/lib/site";
 
 export const profile: Profile = {
   name: "Shorya Gupta",
@@ -20,7 +19,6 @@ export const profile: Profile = {
     leetcode: "https://leetcode.com/u/shoryag7",
     email: "shoryag.gupta@gmail.com",
   },
-  resumePath: withBasePath("/RESUME_SHORYA.pdf"),
 };
 
 export const heroStats = [
